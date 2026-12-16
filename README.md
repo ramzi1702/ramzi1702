@@ -11,10 +11,24 @@ Embedded systems engineer (IPSA, aerospace engineering school) with a networking
 
 ## What I've built (professionally & at school)
 
+### ESGI · Networking & cybersecurity · 2026
+- **[Virus RusTotal](https://github.com/ramzi1702/virus-rustotal)** (annual project, team of 3): self-hosted malware analysis platform. Rust REST API (Axum, SQLx, PostgreSQL), YARA-X signatures written from a real malware corpus, PE/ELF/PDF metadata, 0–100 threat score, SSRF and DNS-rebinding protection, React web app and Tauri desktop app
+- **Blue Team lab:** pfSense firewall and Suricata IPS in inline blocking mode, custom drop rules, kill-chain investigation mapped to MITRE ATT&CK
+- **RustFlow:** Rust command-line PCAP analyzer: Ethernet/IPv4/IPv6/TCP/UDP/ICMP/ARP decoding, bidirectional sessions, traffic statistics
+- **Web pentest CTF:** ranked 1st of 116, 75/75 flags (SQLi, SSTI, XXE, SSRF, JWT, padding oracle, race conditions)
+
+### Streamcore AI · Embedded developer · 2026
 - **DNS decoder for deep packet inspection:** RFC 1035 parsing in C on embedded Linux, request/response matching, NetFlow export
+- **QA automation:** 370 Robot Framework tests reworked, campaign launcher in Python then Rust (Vagrant/Ansible, reports, e-mail notifications)
+
+### SpaceDrone Datalink · Embedded systems engineer · 2024–2025
 - **Ground-to-drone optical link:** distributed architecture on an STM32 cluster, FreeRTOS, Secure Boot, real-time analysis with Tracealyzer
-- **Autonomous quadruped robot (GIST, South Korea):** RGB-D perception, 3-DOF inverse kinematics, custom UART protocol with CRC-8
-- **Supersonic experimental rocket (IPSA):** onboard telemetry, AHRS parsing, separation servo control
+- **Optical alignment & motor control:** Linux GUI in C++/Qt/OpenCV, CAN and Ethernet motor drivers
+
+### IPSA · Aerospace engineering school · 2022–2025
+- **Supersonic experimental rocket:** onboard telemetry, AHRS parsing, separation servo control
+- **Real-time image processing on FPGA:** VHDL pipeline (rotation, mirror, blur, Sobel edge detection) with VGA output
+- **Autonomous quadruped robot (GIST exchange, South Korea):** RGB-D perception, 3-DOF inverse kinematics, custom UART protocol with CRC-8
 
 ## 🗺️ Currently following a computer science roadmap
 
