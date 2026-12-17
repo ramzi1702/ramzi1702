@@ -15,6 +15,7 @@ Embedded systems engineer (IPSA, aerospace engineering school) with a networking
 - **[Virus RusTotal](https://github.com/ramzi1702/virus-rustotal)** (annual project, team of 3): self-hosted malware analysis platform. Rust REST API (Axum, SQLx, PostgreSQL), YARA-X signatures written from a real malware corpus, PE/ELF/PDF metadata, 0–100 threat score, SSRF and DNS-rebinding protection, React web app and Tauri desktop app
 - **[Blue Team lab](https://github.com/ramzi1702/blueteam-pfsense-suricata)** (pair project): pfSense firewall and Suricata IPS in inline blocking mode, custom drop rules, kill-chain investigation mapped to MITRE ATT&CK
 - **[RustFlow](https://github.com/ramzi1702/rustflow)** (individual project): Rust command-line PCAP analyzer: Ethernet/IPv4/IPv6/TCP/UDP/ICMP/ARP decoding, bidirectional sessions, traffic statistics
+- **[coffre.sh](https://github.com/ramzi1702/coffre-luks-vault)** (pair project, Linux exam): Bash script for a LUKS2-encrypted vault holding GPG keys and SSH host configs, with immutable files and hardened permissions
 - **Web pentest CTF:** ranked 1st of 116, 75/75 flags (SQLi, SSTI, XXE, SSRF, JWT, padding oracle, race conditions)
 
 ### Streamcore AI · Embedded developer · 2026
